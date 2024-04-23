@@ -12,10 +12,10 @@ In a highly productive and collaborative environment, a team must communicate ef
 
 The number of bugs detected and fixed is a good KPI for code development, but requires more nuanced interpretation since a variety of factors can affect the metric meaning it does not correlated directly with productivity. For example, a high bug detection rate may be considered bad if the code is poorly implemented, or good if there is high code coverage during testing.
 
-## 4. Code Refactoring
+### 4. Code Refactoring
 
 The amount of code refactoring correlates with productivity by measuring the efficiency of code implementation. If less refactoring is done then the better the first pass code implementation. Some refactoring may always be required with code reviews, but too much code refactoring leads to time loss for other project tasks. The amount of code refactoring can be measured by identification in team communication and in code reviews.
 
-## 5. Task Completion Time Overshoot
+### 5. Task Completion Time Overshoot
 
 The amount of time dedicated to a task after the allocated time period highly correlates to performance. If a task is completed early after it was predicted to take longer, this can imply that the person was productive to get the task done. On the other hand, this KPI can suffer from the inability to accurately predict the require time allocation for tasks.
