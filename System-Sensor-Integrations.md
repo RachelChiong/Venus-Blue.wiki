@@ -25,4 +25,14 @@ _Integration_
 
 # Foot Pedal Sensor
 
+The foot pedal sensor is used to control the velocity of the robot.
+
+_Data Type_
+- TBD
+
+_Integration_
+- The foot pedal sensor is attached via USB to a [Nucleo-429ZI](https://os.mbed.com/platforms/ST-Nucleo-F429ZI/) that handles incoming packets and parameterises them between $0$ being zero velocity and $1$ being full velocity. These are then sent over serial to a local computer that emits them to the robot and dashboard over MQTT.
+
 # Steering Wheel Sensor
+
+TBD
