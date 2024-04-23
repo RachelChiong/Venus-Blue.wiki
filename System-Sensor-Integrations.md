@@ -16,7 +16,7 @@ _Data Type_
 - Angular range: $360^\circ$
 
 _Integration_
-- The laser distance sensor is attached to the 
+- The laser distance sensor is attached to the TurtleBot3 Waffle Pi using the USB2 adaptor. Data messages are used in onboard localisation that are fed through a Kalman filter to determine robot location. This is then emitted over MQTT, along with other localisation data, to be displayed on the dashboard.
 
 <p align="center">
     <img src="https://emanual.robotis.com/assets/images/platform/turtlebot3/hardware_setup/turtlebot3_waffle_pi_components.png" width="600">
