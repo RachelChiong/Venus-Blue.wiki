@@ -1,12 +1,22 @@
 # Laser Distance Sensor
 
-The TurtleBot3 Waffle Pi features an LDS-01 laser distance sensor that is used for robot localisation.
+The TurtleBot3 Waffle Pi features an LDS-01 laser distance sensor that is used for robot localisation. The laser distance sensor can be integrated with the system using a USB adaptor that plugs into the USB2 ports of the raspberry pi onboard, or by direct serial communication over UART.
 
 _Data Type_
-- Data Type
+- Each packet contains an angle, distance measurement and response intensity.
+- Distance range: $120\text{mm to }3500\text{mm}$
+- Distance accuracy:
+  - $120\text{mm to }499\text{mm}$: $\pm 15\text{mm}$
+  - $500\text{mm to }3500\text{mm}$: $\pm 5\\%$
+- Distance precision:
+  - $120\text{mm to }499\text{mm}$: $\pm 10\text{mm}$
+  - $500\text{mm to }3500\text{mm}$:  $\pm 3.5\\%$
+- Scan rate: $300 \pm 10\text{ rpm}$
+- Angular resolution: $\pm 1^\circ$
+- Angular range: $360^\circ$
 
 _Integration_
-- Integration
+- The laser distance sensor is attached to the 
 
 <p align="center">
     <img src="https://emanual.robotis.com/assets/images/platform/turtlebot3/hardware_setup/turtlebot3_waffle_pi_components.png" width="600">
