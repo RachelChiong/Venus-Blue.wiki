@@ -24,4 +24,4 @@ Topic xyz will be used for LIDAR positional information. The turtle bot will pub
 We have decided to use a custom web dashboard with a React-based web frontend and Flask-based backend server. This enables a large amount of flexibility in terms of the features and style of the dashboard whilst still providing access to well tested Python libraries for handling JSON and MQTT. 
 
 ## Protocol Diagram
-![protocol_diagram](https://github.com/RachelChiong/Venus-Blue/assets/51523720/f7950e2a-8a8d-45d5-861a-df180fbf0d69)
+![protocol_diagram](https://github.com/RachelChiong/Venus-Blue/assets/51523720/677e126b-143b-4005-a7b8-1469ec118447)
