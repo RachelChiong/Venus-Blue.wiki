@@ -40,10 +40,10 @@ end
 - DIKW Pyramid Abstraction diagram
 
 # System Integration
-- Full sensor integration details for the entire system
+[System Sensor Integrations](https://github.com/RachelChiong/Venus-Blue/wiki/System-Sensor-Integrations)
 
 # Wireless Network Communications
-- Diagram of the wireless network communications with message protocol diagram
+[Wireless Network Communications or IoT protocols Web dashboards](https://github.com/RachelChiong/Venus-Blue/wiki/Wireless-Network-Communications-or-IoT-protocols-Web-dashboards)
 
 # Key Performance Indicators
-- 5 KPIs sufficiently described in detail
+[Key Performance Indicators (KPIs)](https://github.com/RachelChiong/Venus-Blue/wiki/Key-Performance-Indicators-(KPIs))
