@@ -1,6 +1,19 @@
 Welcome to the Venus-Blue wiki!
 # Project System Overview
-- Block diagram
+The overview block diagram of the system is shown here. There is a combination of different 
+```mermaid
+flowchart LR
+    A[Footpedal]:::green -->|OTG wired| B[Nucleo Board]:::blue
+    B --> |UART| C[Raspberry Pi]:::blue
+    C --> |MQTT| D[PC Dashboard]:::blue
+    C --> |MQTT| E[Turtlebot]:::blue
+    E --> |MQTT| D
+
+subgraph Turtlebot
+    EA[Raspberry Pi] ---|ROS| EB[LiDAR]
+    EA ---|ROS| EC[Turtlebot movement]
+end
+```
 
 # DIKW Pyramid Abstraction
 - DIKW Pyramid Abstraction diagram
