@@ -17,6 +17,7 @@ When the angle of the footpedals is nonzero, we know that they have been pressed
 * The right pedal is beign pressed at a given magnitude determined by the angle of the pedal
 
 ## Wisdom
+We know that the turtlebot must move when one of the pedals have been pressed.
 * The left wheels of the turtlebot need to move at a speed determined by the magnitude of the press
 * The right wheels of the turtlebot need to move at a speed determined by the magnitude of the press
 
