@@ -42,6 +42,9 @@ end
 Gabe
 - My responsibility is to integrate the TurtleBot3 Waffle Pi ROS interface with MQTT to handle wheel movement, handling deployment and execution on the TurtleBot3 and creating the team poster. The contribution involves writing the ROS node that handles the wheels and interfaces with the MQTT pedal and dashboard messages, and handling the development environment for ROS.
 
+Lachie
+ - My responsibility is to handle the localisation of the Turtlebot including algorithm selection and implementation. The main implementation exists within the ROS system on the turtle Raspberry Pi. Here LiDAR and Intertial Measurement Unit (IMU) data will be taken to determine the change in position of the turtlebot and creating a map Via SLAM. The LiDar point cloud will be filtered using Adaptive Monte-Carlo Localisation (AMCL) and the surroundings will be mapped via the use of  a Simultaneous Localisation and Mapping (SLAM). The localisation of the rover will be backed up using sensor fusion with the IMU and mapping data, filtering them through an Extended Karman Filter (EKF) to increase accuracy of data, as well as improve the accuracy and reliability of the map created by the SLAM algorithm. This data will be mapped and displayed on the base station computer via some mapping program displaying via the Web application.
+
 ### Pages
 
 - [System Sensor Integrations](https://github.com/RachelChiong/Venus-Blue/wiki/System-Sensor-Integrations)
