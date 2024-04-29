@@ -1,11 +1,12 @@
-# Venus-Blue: Turtlebot Control with Footpedals with Localisation Display
-## Project Brief:
+## Venus-Blue: Turtlebot Control with Footpedals with Localisation Display
+
+### Project Brief:
 This project involves using the Raspberry Pi platform. A small rover chassis should be controlled, to drive a circuit in a 2m X 2m
 space. The speed and direction of the rover should be controlled by the Foot Pedal. The Foot Pedal should be connected via USB OTG to the
 nucleo board, which should then broadcast the commands via ROS. The rover should also be tracked with a motion model and the onboard
 LiDar, with the display on either using a web dashboard.
 
-# Project System Overview
+### Project System Overview
 The overview block diagram of the system is shown here. There are four main nodes:
 - Nucleo Board Node: which processes data from the peripherals (foot pedals) and transmits to as raspberry Pi using serial. This process is handled in zephyr
 - Raspberry Pi Node: which receives data from the Nucleo board and publishes the data to a specified MQTT topic in JSON format
@@ -36,14 +37,7 @@ end
     class B,C,D,E Node;
 ```
 
-# DIKW Pyramid Abstraction
-- DIKW Pyramid Abstraction diagram
-
-# System Integration
-[System Sensor Integrations](https://github.com/RachelChiong/Venus-Blue/wiki/System-Sensor-Integrations)
-
-# Wireless Network Communications
-[Wireless Network Communications or IoT protocols Web dashboards](https://github.com/RachelChiong/Venus-Blue/wiki/Wireless-Network-Communications-or-IoT-protocols-Web-dashboards)
-
-# Key Performance Indicators
-[Key Performance Indicators (KPIs)](https://github.com/RachelChiong/Venus-Blue/wiki/Key-Performance-Indicators-(KPIs))
+Pages:
+- [System Sensor Integrations](https://github.com/RachelChiong/Venus-Blue/wiki/System-Sensor-Integrations)
+- [Wireless Network Communications or IoT protocols Web dashboards](https://github.com/RachelChiong/Venus-Blue/wiki/Wireless-Network-Communications-or-IoT-protocols-Web-dashboards)
+- [Key Performance Indicators (KPIs)](https://github.com/RachelChiong/Venus-Blue/wiki/Key-Performance-Indicators-(KPIs))
