@@ -52,8 +52,9 @@ The precision and accuracy of the measurements are:
 - Angular resolution: $\pm 1^\circ$
 - Angular range: $360^\circ$
 
-_Integration_
-- The laser distance sensor is attached to the TurtleBot3 Waffle Pi using the USB2 adaptor. Data from the laser distance sensor is handled by the turtlebot3 waffle pi Data messages are used in onboard localisation that are fed through a Kalman filter to determine robot location. This is then emitted over MQTT, along with other localisation data, to be displayed on the dashboard.
+####  _Integration_
+
+The laser distance sensor is attached to the TurtleBot3 Waffle Pi using the USB2 adaptor. The ROS node for the laser distance sensor is launched alongside the main ROS node on the Turtlebot3. Each laser data message is handled for localisation. The localisation data and distance measurements are emitted over MQTT to be displayed on the dashboard.
 
 <p align="center">
     <img src="https://emanual.robotis.com/assets/images/platform/turtlebot3/hardware_setup/turtlebot3_waffle_pi_components.png" width="600">
