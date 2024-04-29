@@ -45,6 +45,9 @@ Gabe
 Lachie
  - My responsibility is to handle the localisation of the Turtlebot including algorithm selection and implementation. The main implementation exists within the ROS system on the turtle Raspberry Pi. Here LiDAR and Intertial Measurement Unit (IMU) data will be taken to determine the change in position of the turtlebot and creating a map Via SLAM. The LiDar point cloud will be filtered using Adaptive Monte-Carlo Localisation (AMCL) and the surroundings will be mapped via the use of  a Simultaneous Localisation and Mapping (SLAM). The localisation of the rover will be backed up using sensor fusion with the IMU and mapping data, filtering them through an Extended Karman Filter (EKF) to increase accuracy of data, as well as improve the accuracy and reliability of the map created by the SLAM algorithm. This data will be mapped and displayed on the base station computer via some mapping program displaying via the Web application.
 
+James
+ - My role within the team is focused around the Pedal Node. There are several key functions that must be implemented. First, a USB OTG protocol is used to communicate between the Nucleo board and pedal inputs. These inputs must later be forwarded on to a Raspberry Pi that is connected to the Nucleo via serial. The Raspberry Pi will listen to these serial data packets and publish them on a MQTT topic for pedal data. My role for the milestone was to develop documentation for Wireless Network Communications or IoT protocols Web dashboards.
+
 ### Pages
 
 - [System Sensor Integrations](https://github.com/RachelChiong/Venus-Blue/wiki/System-Sensor-Integrations)
