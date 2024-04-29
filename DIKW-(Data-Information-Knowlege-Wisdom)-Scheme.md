@@ -25,25 +25,28 @@ We know that the turtlebot must move when one of the pedals have been pressed.
 
 ## Data
 We recieved point cloud data and IMU data from the turtlebot.
-* The IMU accelerometer reading is at a given value
-* There is a point on the pointcloud
-* We values stored in memory with our position, direction and speed
+* The IMU accelerometer reading
+* New points from the lidar
+* Values stored in memory
+* Points on a map
 
 ## Information
 We can gain information about our odometry and surroundings from the sensor data. 
-* The turtlebot is accelerating at a given value
-* There is an something at the location of the point on the point cloud
-* Already collected infromation on our map
-* Previous
+* The accelerometer data gives us infromation about the turtlebots acceleration
+* New points on the lidar gives us information about what is in front of us
+* Values stored in memory give us infromation about the turtlebots speed, position and direction
+* The points on a map contain infromation about objects in the surrounding area
 
 ## Knowledge
-* The turtlebot 
-* There is an object in front of the turtlebot
-* The turtlebot is at a given location that we already know ((0, 0) at the start)
-* The turtlebot is moving at a speed we already know (0 when at the start)
-* The turtlebot is facing a given direction
+* If the turtlebot's acceleration is non-zero we known the speed of the trutlebot is changing 
+* If there are new points on the lidar, we know there are objects in front of the turtlebot
+* From the values stored in memory, we know the turtlebot is traveling in the given direction at a given speed from a given position
+* From infromation about our surounding area we know what objects are around the turtlebot
 
 
 ## Wisdom
-* If the turtlebot is accelerating, the speed of the turtlebot is changing
-* Given our position on the map, the direcition of the turtlebot, and infromation we already know on our map, 
+* If the turtlebot's speed is change, we must update the speed value in memory
+* If the turtlebot's speed is non-zero, then the turtlebots position should be updated in memory.
+* If there is an object in front of us
+*  If there is an object on the map slightly closer to us than our previous position and we are moving forward, we are moving towards that object
+*  If there is an object on the map slightly further from us than our previous position and we are moving backwards, we are backing away from that object
