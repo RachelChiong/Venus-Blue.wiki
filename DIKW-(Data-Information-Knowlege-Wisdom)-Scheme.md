@@ -38,6 +38,7 @@ We can gain information about our odometry and surroundings from the sensor data
 * The points on a map contain infromation about objects in the surrounding area
 
 ## Knowledge
+From our information we are able to determine the current speed, position, direction and position of objects around us. 
 * If the turtlebot's acceleration is non-zero we known the speed of the trutlebot is changing 
 * If the x and y acceleration are both changing, we know that the turtlebot is turning
 * From the values stored in memory, we know the turtlebot is traveling in the given direction at a given speed from a given position
@@ -48,6 +49,7 @@ We can gain information about our odometry and surroundings from the sensor data
   *   If there is an object on the map that is slightly left/right on the map as compared to our position, we are moving slightly left or right of these objects. 
 
 ## Wisdom
+If there is a change in information, or non-zero change values, they should then be updated in the system. All new information shoud also be added into the system. 
 * If the turtlebot's speed is changing, we must update the speed value in memory
 * If the turtlebot's speed is non-zero, then the turtlebots position should be updated in memory.
 * If the turtlebot is turning, we should then update the direction of the turtlebot in memory
