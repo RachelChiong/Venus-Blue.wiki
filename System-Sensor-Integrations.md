@@ -23,16 +23,18 @@ _Integration_
     <img src="https://emanual.robotis.com/assets/images/platform/turtlebot3/appendix_lds/lds_lines.png" width="200">
 </p>
 
-# Foot Pedal Sensor
+# Foot Pedal
+
+The [foot pedal](https://www.saitek.com/manuals/pro_flight_rudder_pedals_en.pdf) sensor is used to control the velocity of each of side of the robot. Pressing the left pedal increases the velocity of the left wheels, and pressing the right pedal increases the velocity of the right wheels.
+
+<p align="center">
+    <img src="https://github.com/RachelChiong/Venus-Blue/assets/52615052/ea9ab651-e3f6-4d18-a11f-86b6e4a79de0" width="600">
+</p>
 
 The foot pedal sensor is used to control the velocity of the robot.
 
 _Data Type_
-- TBD
+- The foot pedal device uses similar OTG
 
 _Integration_
 - The foot pedal sensor is attached via USB to a [Nucleo-429ZI](https://os.mbed.com/platforms/ST-Nucleo-F429ZI/) that handles incoming packets and parameterises them between $0$ being zero velocity and $1$ being full velocity. These are then sent over serial to a local computer that emits them to the robot and dashboard over MQTT.
-
-# Steering Wheel Sensor
-
-TBD
