@@ -39,6 +39,9 @@ end
 
 ### Team Roles
 
+Gabe
+- My responsibility is to integrate the TurtleBot3 Waffle Pi ROS interface with MQTT to handle wheel movement, handling deployment and execution on the TurtleBot3 and creating the team poster.
+
 ### Pages
 
 - [System Sensor Integrations](https://github.com/RachelChiong/Venus-Blue/wiki/System-Sensor-Integrations)
