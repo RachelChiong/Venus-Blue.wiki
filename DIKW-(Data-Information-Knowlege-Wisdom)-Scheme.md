@@ -39,14 +39,17 @@ We can gain information about our odometry and surroundings from the sensor data
 
 ## Knowledge
 * If the turtlebot's acceleration is non-zero we known the speed of the trutlebot is changing 
+* If the x and y acceleration are both changing, we know that the turtlebot is turning
 * If there are new points on the lidar, we know there are objects in front of the turtlebot
 * From the values stored in memory, we know the turtlebot is traveling in the given direction at a given speed from a given position
 * From infromation about our surounding area we know what objects are around the turtlebot
 
 
 ## Wisdom
-* If the turtlebot's speed is change, we must update the speed value in memory
-* If the turtlebot's speed is non-zero, then the turtlebots position should be updated in memory.
 * If there is an object in front of us
   *   If there is an object on the map slightly closer to us than our previous position and we are moving forward, we are moving towards that object
   *   If there is an object on the map slightly further from us than our previous position and we are moving backwards, we are backing away from that object
+  *   If there is an object on the map that is slightly left/right on the map as compared to our position, we are moving slightly left or right of these objects. 
+* If the turtlebot's speed is change, we must update the speed value in memory
+* If the turtlebot's speed is non-zero, then the turtlebots position should be updated in memory.
+* If the turtlebot is turning, we should then update the direction of the turtlebot in memory
