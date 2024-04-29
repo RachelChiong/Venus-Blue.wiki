@@ -12,12 +12,12 @@ We can determine the angle of the footpedal base on the adc reading.
 * The right pedal is at a given angle determined by the adc from the right pedal
 
 ## Knowledge
-When the angle of the footpedals change, we know that the
-* The left pedal is being pressed at a given magnitiude
-* The right pedal is beign pressed at a given magnitude 
+When the angle of the footpedals is nonzero, we know that they have been pressed. 
+* The left pedal is being pressed at a given magnitiude determined by the angle of the pedal
+* The right pedal is beign pressed at a given magnitude determined by the angle of the pedal
 
 ## Wisdom
-* The left wheels of the turtlebot need to change speed
-* The right wheels of the turtlebot need change speed
+* The left wheels of the turtlebot need to move at a speed determined by the magnitude of the press
+* The right wheels of the turtlebot need to move at a speed determined by the magnitude of the press
 
 # Localisation
