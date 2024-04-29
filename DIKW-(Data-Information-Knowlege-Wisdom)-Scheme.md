@@ -22,3 +22,28 @@ We know that the turtlebot must move when one of the pedals have been pressed.
 * The right wheels of the turtlebot need to move at a speed determined by the magnitude of the press
 
 # Localisation
+
+## Data
+We recieved point cloud data and IMU data from the turtlebot.
+* The IMU accelerometer reading is at a given value
+* There is a point on the pointcloud
+* We values stored in memory with our position, direction and speed
+
+## Information
+We can gain information about our odometry and surroundings from the sensor data. 
+* The turtlebot is accelerating at a given value
+* There is an something at the location of the point on the point cloud
+* Already collected infromation on our map
+* Previous
+
+## Knowledge
+* The turtlebot 
+* There is an object in front of the turtlebot
+* The turtlebot is at a given location that we already know ((0, 0) at the start)
+* The turtlebot is moving at a speed we already know (0 when at the start)
+* The turtlebot is facing a given direction
+
+
+## Wisdom
+* If the turtlebot is accelerating, the speed of the turtlebot is changing
+* Given our position on the map, the direcition of the turtlebot, and infromation we already know on our map, 
