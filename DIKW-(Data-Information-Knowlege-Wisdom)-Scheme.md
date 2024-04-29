@@ -48,5 +48,5 @@ We can gain information about our odometry and surroundings from the sensor data
 * If the turtlebot's speed is change, we must update the speed value in memory
 * If the turtlebot's speed is non-zero, then the turtlebots position should be updated in memory.
 * If there is an object in front of us
- * If there is an object on the map slightly closer to us than our previous position and we are moving forward, we are moving towards that object
- * If there is an object on the map slightly further from us than our previous position and we are moving backwards, we are backing away from that object
+  *   If there is an object on the map slightly closer to us than our previous position and we are moving forward, we are moving towards that object
+  *   If there is an object on the map slightly further from us than our previous position and we are moving backwards, we are backing away from that object
