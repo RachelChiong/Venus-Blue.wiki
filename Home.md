@@ -40,7 +40,7 @@ end
 ### Team Roles
 
 Gabe
-- My responsibility is to integrate the TurtleBot3 Waffle Pi ROS interface with MQTT to handle wheel movement, handling deployment and execution on the TurtleBot3 and creating the team poster.
+- My responsibility is to integrate the TurtleBot3 Waffle Pi ROS interface with MQTT to handle wheel movement, handling deployment and execution on the TurtleBot3 and creating the team poster. The contribution involves writing the ROS node that handles the wheels and interfaces with the MQTT pedal and dashboard messages, and handling the development environment for ROS.
 
 ### Pages
 
