@@ -31,8 +31,6 @@ The [foot pedal](https://www.saitek.com/manuals/pro_flight_rudder_pedals_en.pdf)
     <img src="https://github.com/RachelChiong/Venus-Blue/assets/52615052/ea9ab651-e3f6-4d18-a11f-86b6e4a79de0" width="600">
 </p>
 
-The foot pedal sensor is used to control the velocity of the robot.
-
 _Data Type_
 - The foot pedal produces the magnitude to which each pedal is pressed. The specific data type is yet to be determined.
 
