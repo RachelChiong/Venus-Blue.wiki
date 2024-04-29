@@ -69,8 +69,10 @@ The [foot pedal](https://www.saitek.com/manuals/pro_flight_rudder_pedals_en.pdf)
     <img src="https://github.com/RachelChiong/Venus-Blue/assets/52615052/ea9ab651-e3f6-4d18-a11f-86b6e4a79de0" width="600">
 </p>
 
-_Data Type_
-- The foot pedal produces the magnitude to which each pedal is pressed. The specific data type is yet to be determined.
+#### _Data Type_
 
-_Integration_
-- The foot pedal sensor is attached via USB to a [Nucleo-429ZI](https://os.mbed.com/platforms/ST-Nucleo-F429ZI/) that handles incoming packets and parameterises the magnitude of each pedal press between zero and one. These values are sent over serial to a local computer that emits them over MQTT to the robot and dashboard.
+The foot pedal produces the magnitude to which each pedal is pressed. The specific data type is yet to be determined.
+
+#### B_Integration_
+
+The foot pedal sensor is attached via USB to a [Nucleo-429ZI](https://os.mbed.com/platforms/ST-Nucleo-F429ZI/) that handles incoming packets. The magnitude of each pedal press will be parameterised between zero and one and sent over serial to a local computer, which emits them over MQTT to the robot and dashboard.
