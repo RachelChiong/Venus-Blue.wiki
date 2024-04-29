@@ -16,7 +16,7 @@ _Data Type_
 - Angular range: $360^\circ$
 
 _Integration_
-- The laser distance sensor is attached to the TurtleBot3 Waffle Pi using the USB2 adaptor. Data messages are used in onboard localisation that are fed through a Kalman filter to determine robot location. This is then emitted over MQTT, along with other localisation data, to be displayed on the dashboard.
+- The laser distance sensor is attached to the TurtleBot3 Waffle Pi using the USB2 adaptor. Data from the laser distance sensor is handled by the turtlebot3 waffle pi Data messages are used in onboard localisation that are fed through a Kalman filter to determine robot location. This is then emitted over MQTT, along with other localisation data, to be displayed on the dashboard.
 
 <p align="center">
     <img src="https://emanual.robotis.com/assets/images/platform/turtlebot3/hardware_setup/turtlebot3_waffle_pi_components.png" width="600">
@@ -34,7 +34,7 @@ The [foot pedal](https://www.saitek.com/manuals/pro_flight_rudder_pedals_en.pdf)
 The foot pedal sensor is used to control the velocity of the robot.
 
 _Data Type_
-- The foot pedal device uses similar OTG
+- The foot pedal produces the magnitude to which each pedal is pressed. The specific data type is yet to be determined.
 
 _Integration_
-- The foot pedal sensor is attached via USB to a [Nucleo-429ZI](https://os.mbed.com/platforms/ST-Nucleo-F429ZI/) that handles incoming packets and parameterises them between $0$ being zero velocity and $1$ being full velocity. These are then sent over serial to a local computer that emits them to the robot and dashboard over MQTT.
+- The foot pedal sensor is attached via USB to a [Nucleo-429ZI](https://os.mbed.com/platforms/ST-Nucleo-F429ZI/) that handles incoming packets and parameterises the magnitude of each pedal press between zero and one. These values are sent over serial to a local computer that emits them over MQTT to the robot and dashboard.
