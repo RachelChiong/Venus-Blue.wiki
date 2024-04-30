@@ -20,12 +20,13 @@ flowchart LR
     A[Footpedal] -->|OTG wired| B[Nucleo Board]
     B --> |UART| C[Raspberry Pi]:::blue
     C -.-> |MQTT| D[PC Dashboard]:::blue
-    C -.-> |MQTT| E[Turtlebot]:::blue
-    E -.-> |MQTT| D
+    C -.-> |MQTT| EA
+    EB -.-> |MQTT| D
+    EC -.-> |MQTT| D
 
-subgraph Turtlebot
-    EA[Raspberry Pi] ---|ROS| EB[LiDAR]
-    EA ---|ROS| EC[Turtlebot movement]
+subgraph E[Turtlebot]
+    EA[Raspberry Pi] ---|ROS| EB[Localisation Node]
+    EA ---|ROS| EC[Telemetry Node]
 end
 
 %% Defining the styles
@@ -34,7 +35,7 @@ end
 
 %% Assigning styles to nodes
     class A Input;
-    class B,C,D,E Node;
+    class B,C,D,EB,EC Node;
 ```
 
 ### Team Roles
@@ -47,6 +48,9 @@ Lachie
 
 James
  - My role within the team is focused around the Pedal Node. There are several key functions that must be implemented. First, a USB OTG protocol is used to communicate between the Nucleo board and pedal inputs. These inputs must later be forwarded on to a Raspberry Pi that is connected to the Nucleo via serial. The Raspberry Pi will listen to these serial data packets and publish them on a MQTT topic for pedal data. My role for the milestone was to develop documentation for Wireless Network Communications or IoT protocols Web dashboards.
+
+Rachel
+- My role within the team is to design and create the web dashboard. This dashboard will display the X,Y,Z values received from the the foot pedals and the telemetry and localisation data from the Turtlebot. This information will be retrieved using MQTT nodes.
 
 ### Pages
 
