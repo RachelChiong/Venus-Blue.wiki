@@ -1,21 +1,21 @@
-Key performance indicators (KPIs) are metrics that are used to proxy for performance.
+Key performance indicators (KPIs) are metrics that are used to proxy for system performance.
 
-# 1. Lines Changed per Day
+## 1. Localisation Performance
 
-The number of lines changed per day in the repository is a key performance indicator since it directly correlates to the amount of work being done with the code base. As more functionality and changes are made, the closer the project comes to completion and success. This is true in general, but this metric can fail to correctly correlate changes with corresponding productivity. Highly technical changes and high-quality work produce less code for a high amount of productivity. Furthermore, this KPI may capture changes that are not directly productivity-related.
+The ability to accurately determine the position of the turtlebot in a $2 \times 2$ metre grid. We aim to get within $\pm0.5\text{m}$ of the true turtlebot location.
 
-# 2. Team Messages per Day
+## 2. Responsiveness
 
-In a highly productive and collaborative environment, a team must communicate effectively to enable different components of the system to be integrated. Therefore, productivity can be proxied by the amount of communication within the team. Our choice of communication is over a messaging system, and hence the number of messages can be used as a KPI. This metric may not be valid when team messages are not related to the project.
+The response time between sensing control inputs and moving the turtlebot. This includes the ability to communicate between the sensors and the turtlebot. We aim to move the turtlebot within half a second of sensor input.
 
-# 3. Bug Detection Rate
+## 3. Mobility
 
-The number of bugs detected and fixed is a good KPI for code development, but requires more nuanced interpretation since a variety of factors can affect the metric meaning it does not correlate directly with productivity. For example, a high bug detection rate may be considered bad if the code is poorly implemented, or good if there is high code coverage during testing.
+The ability to move the turtlebot around the field in a desired manner (left, right, forward, backwards). We aim to able to achieve all basic movements.
 
-# 4. Code Refactoring
+## 4. Mapping Performance
 
-The amount of code refactoring correlates with productivity by measuring the efficiency of code implementation. If less refactoring is done then the better the first-pass code implementation. Some refactoring may always be required with code reviews, but too much code refactoring leads to time loss for other project tasks. The amount of code refactoring can be measured by identification in team communication and code reviews.
+Ability to map the course and any static obstacles within a good degree of accuracy. We aim to map the entire course and any obstacles placed in the arena within $\pm0.5\text{m}$.
 
-# 5. Task Completion Time Overshoot
+## 5. Velocity Control
 
-The amount of time dedicated to a task after the allocated period highly correlates to performance. If a task is completed early after it was predicted to take longer, this can imply that the person was productive in getting the task done. On the other hand, this KPI can suffer from the inability to accurately predict the required time allocation for tasks.
+The ability to control how fast the turtlebot is moving, and change the velocity with the foot pedal. We aim to linearly control the velocity of the turtlebot, and change the direction
