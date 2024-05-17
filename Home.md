@@ -1,12 +1,12 @@
-## Venus-Blue: Turtlebot Control with Footpedals with Localisation Display
+# Venus-Blue: Turtlebot Control with Footpedals with Localisation Display
 
-### Project Brief:
+## Project Brief:
 This project involves using the Raspberry Pi platform. A small rover chassis should be controlled, to drive a circuit in a 2m X 2m
 space. The speed and direction of the rover should be controlled by the Foot Pedal. The Foot Pedal should be connected via USB OTG to the
 nucleo board, which should then broadcast the commands via ROS. The rover should also be tracked with a motion model and the onboard
 LiDar, with the display on either using a web dashboard.
 
-### Project System Overview
+## Project System Overview
 The overview block diagram of the system is shown here. There are four main nodes:
 - Nucleo Board Node: which processes data from the peripherals (foot pedals) and transmits to as raspberry Pi using serial. This process is handled in zephyr
 - Raspberry Pi Node: which receives data from the Nucleo board and publishes the data to a specified MQTT topic in JSON format
@@ -38,21 +38,47 @@ end
     class B,C,D,EB,EC Node;
 ```
 
-### Team Roles
+## User Guide
+### Visualisation Dashboard
+**Pre-requisites:**
+- Docker
+- Docker-compose
+- UQ internet connection (to interact with MQTT nodes)
 
-Gabe
+**Tech-stack:**
+- React-Typescript (frontend)
+- Flask-Python (backend) 
+
+**Steps:**
+1. Ensure docker is running
+2. Go to ```dashboard/``` and run
+```sh
+docker-compose up
+```
+This should spin up two sub-containers.
+- frontend: ```localhost:3000```
+- backend: ```localhost:5001```
+
+3. To close the dashboard, run
+```sh
+docker-compose down -v
+```
+
+## Team Roles
+
+**Gabe**
 - My responsibility is to integrate the TurtleBot3 Waffle Pi ROS interface with MQTT to handle wheel movement, handling deployment and execution on the TurtleBot3 and creating the team poster. The contribution involves writing the ROS node that handles the wheels and interfaces with the MQTT pedal and dashboard messages, and handling the development environment for ROS.
 
-Lachie
+**Lachie**
  - My responsibility is to handle the localisation of the Turtlebot including algorithm selection and implementation. The main implementation exists within the ROS system on the turtle Raspberry Pi. Here LiDAR and Intertial Measurement Unit (IMU) data will be taken to determine the change in position of the turtlebot and creating a map Via SLAM. The LiDar point cloud will be filtered using Adaptive Monte-Carlo Localisation (AMCL) and the surroundings will be mapped via the use of  a Simultaneous Localisation and Mapping (SLAM). The localisation of the rover will be backed up using sensor fusion with the IMU and mapping data, filtering them through an Extended Karman Filter (EKF) to increase accuracy of data, as well as improve the accuracy and reliability of the map created by the SLAM algorithm. This data will be mapped and displayed on the base station computer via some mapping program displaying via the Web application.
 
-James
+**James**
  - My role within the team is focused around the Pedal Node. There are several key functions that must be implemented. First, a USB OTG protocol is used to communicate between the Nucleo board and pedal inputs. These inputs must later be forwarded on to a Raspberry Pi that is connected to the Nucleo via serial. The Raspberry Pi will listen to these serial data packets and publish them on a MQTT topic for pedal data. My role for the milestone was to develop documentation for Wireless Network Communications or IoT protocols Web dashboards.
 
-Rachel
+**Rachel**
 - My role within the team is to design and create the web dashboard. This dashboard will display the X,Y,Z values received from the the foot pedals and the telemetry and localisation data from the Turtlebot. This information will be retrieved using MQTT nodes.
 
-### Pages
+## Pages
 
 - [System Sensor Integrations](https://github.com/RachelChiong/Venus-Blue/wiki/System-Sensor-Integrations)
 - [Wireless Network Communications or IoT protocols Web dashboards](https://github.com/RachelChiong/Venus-Blue/wiki/Wireless-Network-Communications-or-IoT-protocols-Web-dashboards)
