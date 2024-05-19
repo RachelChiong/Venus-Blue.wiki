@@ -33,22 +33,22 @@ The complexities with meeting this KPI was in finding a model to accurately loca
 The response time between sensing control inputs and moving the turtlebot. This includes the ability to communicate between the sensors and the turtlebot. We aim to move the turtlebot within half a second of sensor input.
 
 ### Results and Complexities
-@Gabe @James
 
 ## 3. Mobility
 
 The ability to move the turtlebot around the field in a desired manner (left, right, forward, backwards). We aim to able to achieve all basic movements.
 
 ### Results and Complexities
-@Gabe @Lachie
-
-## Results and Complexities
 
 ## 4. Velocity Control
 
 The ability to control how fast the turtlebot is moving, and change the velocity with the foot pedal. We aim to linearly control the velocity of the turtlebot, and change the direction
 
-### 
+### Results and Complexities
+
 
 ## 5. Dashboard
 @Rachel
+
+### Results and Complexities
+
