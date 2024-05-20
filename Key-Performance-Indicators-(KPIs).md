@@ -32,7 +32,7 @@ The complexities with meeting this KPI was in finding a model to accurately loca
 
 ## 2. Responsiveness
 
-The response time between sensing control inputs and moving the turtlebot. This includes the ability to communicate between the sensors and the turtlebot. We aim to move the turtlebot within half a second of sensor input.
+The responsiveness was successfully reduced to less than 0.5 seconds as per the KPI. Fortunately the network connection during testing was satisfactory and did not prevent reaching this goal. No optimisation was required to reduce response time.
 
 ## 3. Mobility
 
