@@ -44,11 +44,9 @@ We were successfully able to move the turtlebot in all directions.
 
 ## 5. Velocity Control
 
-The ability to control how fast the turtlebot is moving, and change the velocity with the foot pedal. We aim to linearly control the velocity of the turtlebot, and change the direction.
-
-The velocity was successfully able to be controlled. The foot pedals 
+The velocity was successfully able to be controlled. The foot pedal control were determined to output an $x$, $y$ and $z$ values corresponding to the left pedal position, right pedal position, and pedal rotation respectively. The $x$ and $y$ values were normalised for the turtlebot linear velocity, and their difference used to calculate angular velocity.
 
 Initially the control node was written in C++ and intended to be run natively on the TurtleBot to gain low level control of the motors. This was intended to increase the maximum velocity of the TurtleBot, since the simple command velocity built in node was limiting. Due to the inability to SSH onto the device and the risk of disabling the turtlebot3 before other teams were able to use it, the native C++ node was scrapped. The C++ node was successfully able to multithread both ROS and MQTT concurrently in a thread safe manner.
 
-Instead, the control node was rewritten in Python as a ROS node on the main computer.
+Instead, the control node was rewritten in Python as a ROS node on the main computer. One asynchronous coroutine listens to MQTT messages and adds them to a thread safe queue. Another coroutine pops from this queue and publishes corresponding control values. 
 
