@@ -64,17 +64,22 @@ Start the serial comms MQTT node:
 cd pedal && python3 pi_serial.py
 ```
 
-Initialise the ROS environment to point to the TurtleBot:
-```
-https://github.com/RachelChiong/Venus-Blue/wiki/Key-Performance-Indicators-(KPIs)
+Initialise the ROS environment to point to the TurtleBot (Replace 32 with the turtlebot ID):
+```bash
+export ROS_DOMAIN_ID=32
+export TURTLEBOT3_MODEL=waffle_pi
+export RMW_IMPLEMENTATION=rwm_cyclonedds_cpp
+source /opt/ros/humble/setup.bash
 ```
 
 Build and run the controller. The MQTT server can be selected by passing `mqtt_server`, `mqtt_port` arguments to `ros2 run`.
 
 ```bash
+source /opt/ros/humble/setup.bash
 cd turtlebot
-ros2 build
-ros2 run venusblue venusblue.launch
+colcon build --sylink-install --pkgs-select venusbluepy
+source /install/setup.bash
+ros2 launch venusblue venusblue.launch
 ```
 
 ### Visualisation Dashboard
