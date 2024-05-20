@@ -39,6 +39,35 @@ end
 ```
 
 ## User Guide
+
+### Hardware
+
+Components required:
+- Footpedal
+- Nucleo board.
+- USB A to micro cables.
+
+Setup:
+- Using a USB A to micro cable, plug the foot pedal into the Nucleo board.
+- Using a second cable, plug the Nucleo board into the host machine.
+
+### Turtlebot Controller
+
+Start the serial comms MQTT node:
+
+```python
+python 
+```
+
+Initialise the ROS environment:
+-
+
+Launch the controller.
+
+#### Hardward
+
+#### 
+
 ### Visualisation Dashboard
 **Pre-requisites:**
 - Docker
