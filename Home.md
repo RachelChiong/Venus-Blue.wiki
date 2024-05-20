@@ -53,22 +53,32 @@ Setup:
 
 ### Turtlebot Controller
 
+Clone the repository:
+```bash
+git clone https://github.com/RachelChiong/Venus-Blue.git
+```
+
 Start the serial comms MQTT node:
 
 ```python
-python 
+cd pedal && python3 pi_serial.py
 ```
 
-Initialise the ROS environment:
--
+Initialise the ROS environment to point to the TurtleBot:
+```
+ROS?=?
+```
 
-Launch the controller.
+Build and run the controller. The MQTT server can be selected by passing `mqtt_server`, `mqtt_port` arguments to `ros2 run`.
 
-#### Hardward
-
-#### 
+```bash
+cd turtlebot
+ros2 build
+ros2 run venusblue venusblue.launch
+```
 
 ### Visualisation Dashboard
+
 **Pre-requisites:**
 - Docker
 - Docker-compose
