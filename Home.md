@@ -77,7 +77,7 @@ Build and run the controller. The MQTT server can be selected by passing `mqtt_s
 ```bash
 source /opt/ros/humble/setup.bash
 cd turtlebot
-colcon build --sylink-install --pkgs-select venusbluepy
+colcon build --sylink-install --packages-select venusbluepy
 source /install/setup.bash
 ros2 launch venusblue venusblue.launch
 ```
