@@ -66,7 +66,7 @@ cd pedal && python3 pi_serial.py
 
 Initialise the ROS environment to point to the TurtleBot:
 ```
-ROS?=?
+https://github.com/RachelChiong/Venus-Blue/wiki/Key-Performance-Indicators-(KPIs)
 ```
 
 Build and run the controller. The MQTT server can be selected by passing `mqtt_server`, `mqtt_port` arguments to `ros2 run`.
