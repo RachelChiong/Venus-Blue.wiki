@@ -38,9 +38,13 @@ The response time between sensing control inputs and moving the turtlebot. This 
 
 ## 3. Mobility
 
-The ability to move the turtlebot around the field in a desired manner (left, right, forward, backwards). We aim to able to achieve all basic movements.
+We were successfully able to move the turtlebot in all directions.
 
 ### Results and Complexities
+
+Initially the control node was written in C++ and intended to be run natively on the TurtleBot to gain low level control of the motors. This was intended to increase the maximum velocity of the TurtleBot, since the simple command velocity built in node was limiting. Due to the inability to SSH onto the device and the risk of disabling the turtlebot3 before other teams were able to use it, the native C++ node was scrapped. The C++ node was successfully able to multithread both ROS and MQTT concurrently in a thread safe manner.
+
+Instead, the control node was rewritten in Python as a ROS node on the main computer.
 
 ## 4. Velocity Control
 
