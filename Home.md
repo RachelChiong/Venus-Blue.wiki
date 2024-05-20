@@ -64,7 +64,7 @@ Start the serial comms MQTT node:
 cd pedal && python3 pi_serial.py
 ```
 
-Initialise the ROS environment to point to the TurtleBot (Replace 32 with the turtlebot ID):
+Initialise the ROS environment to point to the TurtleBot (This is for a waffle_pi with domain id 32, change these values for another turtlebot model or domain id):
 ```bash
 export ROS_DOMAIN_ID=32
 export TURTLEBOT3_MODEL=waffle_pi
