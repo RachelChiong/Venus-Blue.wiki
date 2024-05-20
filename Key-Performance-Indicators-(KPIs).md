@@ -36,7 +36,7 @@ The responsiveness was successfully reduced to less than 0.5 seconds as per the 
 
 ## 3. Mobility
 
-We were successfully able to move the turtlebot in all directions.
+The TurtleBot was successfully able to move all in all directions. We found that at full extension, the foot pedal would sometimes flicker between zero and maximum amplitude, causing the turtlebot to stutter. This was avoided with proper control of the foot pedals during operation. This could have been somewhat rectified by a moving window filter on the control inputs, however this would affect the response time of the TurtleBot.
 
 ## 4. System State Visibility
 
