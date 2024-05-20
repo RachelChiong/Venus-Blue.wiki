@@ -12,9 +12,9 @@ The response time between sensing control inputs and moving the turtlebot. This 
 
 The ability to move the turtlebot around the field in a desired manner (left, right, forward, backwards). We aim to able to achieve all basic movements.
 
-## 4. Mapping Performance
+## 4. System State Visibility
 
-Ability to map the course and any static obstacles within a good degree of accuracy. We aim to map the entire course and any obstacles placed in the arena within $\pm0.5\text{m}$.
+The ability to visualise the position of the TurtleBot in space. We aim to visualise the location and velocity of the turtlebot, as well as the control inputs, all within a response time of 0.5 seconds.
 
 ## 5. Velocity Control
 
