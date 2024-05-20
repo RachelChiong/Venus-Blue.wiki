@@ -39,9 +39,9 @@ The responsiveness was successfully reduced to less than 0.5 seconds as per the 
 The TurtleBot was successfully able to move all in all directions. We found that at full extension, the foot pedal would sometimes flicker between zero and maximum amplitude, causing the turtlebot to stutter. This was avoided with proper control of the foot pedals during operation. This could have been somewhat rectified by a moving window filter on the control inputs, however this would affect the response time of the TurtleBot.
 
 ## 4. System State Visibility
-The display web app must be able to display feedback from the pedals and the turtlebot. Including the x, y and twist of the pedals, the wheel speeds, vx and vy, as well as the angular and linear velocity of the turtlebot. It must also be able to display an update for the turtlebot's position updating at a rate of at least 10hz.
+The display web app must be able to display feedback from the pedals and the turtlebot. Including the x, y and twist of the pedals, the wheel speeds, vx and vy, as well as the angular and linear velocity of the turtlebot. It must also be able to display an update for the turtlebot's position updating at a rate of at least 10Hz.
 
-One of the main complexities for the dashboard was getting the right refresh rate. There was work towards getting more interesting display including showing the turtlebots directon and speed vector etc. However, this took a fair amount of computation power in which slowed down the update rate of the display. This was also a problem when it came to displaying the locaiton of the turtlebot. In the end, a basic display was chosen as a means to reduce computational complexity to allow for a satisfactory refresh rate, whilst still displaying all the needed information. 
+One of the main complexities for the dashboard was getting the right refresh rate. There was work towards getting more interesting display including showing the turtlebots direction and speed vector etc. However, this took a fair amount of computation power in which slowed down the update rate of the display. This was also a problem when it came to displaying the location of the turtlebot. In the end, a basic display was chosen as a means to reduce computational complexity to allow for a satisfactory refresh rate, whilst still displaying all the needed information.
 
 ## 5. Velocity Control
 
@@ -51,3 +51,4 @@ Initially the control node was written in C++ and intended to be run natively on
 
 Instead, the control node was rewritten in Python as a ROS node on the main computer. One asynchronous coroutine listens to MQTT messages and adds them to a thread safe queue. Another coroutine pops from this queue and publishes corresponding control values. 
 
+The other main complexity of the velocity control was the turtlebot switching off when the speed when over the max instead of saturating. This meant that when a wheel went to fast, it would just stop. So we had to create a saturation method in the ros side of the code and reduce the maximum speed from what it actually is in order to have the turtlebot function properly, and not turn the wrong way after one wheel saturating. 
